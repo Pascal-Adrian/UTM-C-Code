@@ -1,0 +1,119 @@
+Ionescu Ana
+15 3 2000
+1
+Bucuresti Victoriei 20 RO-030024
+Bucuresti Unirii 2 RO-030102
+
+Popescu Andrei
+12 6 1995
+M
+Brasov Mihail_Sadoveanu 18 RO-500123
+Brasov Decebal 3 RO-500224
+
+Mihai Cristina
+8 11 2004
+F
+Iasi Carol_I 11 RO-700030
+Iasi Stefan_cel_Mare 23 RO-700047
+
+Popa Marius
+29 7 1992
+M
+Timisoara Gheorghe_Lazar 32 RO-300076
+Timisoara Libertatii 3A RO-300102
+
+Barbu Diana
+18 2 1998
+F
+Cluj-Napoca Avram_Iancu 11 RO-400001
+Cluj-Napoca Mihai_Viteazu 18 RO-400004
+
+Munteanu Alexandru
+14 2 1999
+M
+Bacau Eroilor 45 RO-600018
+Bacau Cuza_Voda 12 RO-600012
+
+Constantin Maria
+5 7 2001
+0
+Galati Traian 17 RO-800001
+Galati Dunarii 2 RO-800004
+
+Badea Ionut
+19 12 1994
+M
+Pitesti Albesti 8 RO-110014
+Pitesti Stefan_cel_Mare 12 RO-110018
+
+Petrescu Elena
+23 9 2003
+F
+Oradea Decebal 23 RO-410011
+Oradea Mihai_Viteazu 15 RO-410006
+
+Dumitru Marian
+8 5 1990
+M
+Bucharest Iuliu_Maniu 17 RO-061053
+Bucharest Victoriei 1 RO-011731
+
+Tudor Ana-Maria
+11 10 2005
+F
+Suceava Stefan_cel_Mare 4 RO-720024
+Suceava Mihai_Eminescu 10 RO-720033
+
+Popa Vlad
+27 4 1997
+1
+Botosani Vasile_Alecsandri 15 RO-710013
+Botosani Mihai_Eminescu 22 RO-710025
+
+Nistor Andreea
+17 6 1993
+F
+Ploiesti Alexandru_Ioan_Cuza 6 RO-100012
+Ploiesti Carol_I 3 RO-100028
+
+Radulescu Stefan
+4 3 2002
+0
+Baia_Mare Revolutiei_1989 17 RO-430010
+Baia_Mare Unirii 7 RO-430025
+
+Cristea Alina
+9 12 1987
+F
+Buzau Alexandru_Sahia 16 RO-120029
+Buzau Victoriei 2 RO-120035
+
+Preda Mihai
+14 7 2000
+M
+Ramnicu_Valcea Unirii 1 RO-240062
+Ramnicu_Valcea Mihai_Viteazu 11 RO-240087
+
+Muresan Ioana
+30 9 1998
+F
+Zalau Unirii 5 RO-450026
+Zalau Mihai_Viteazu 9 RO-450040
+
+Tanase Andrei
+18 1 1996
+0
+Bacau Republicii 7 RO-600016
+Bacau Vasile_Alecsandri 13 RO-600035
+
+Vasilescu Maria
+3 4 2004
+F
+Giurgiu Libertatii 12 RO-080001
+Giurgiu Unirii 7 RO-080014
+
+Pavel Cristian
+22 12 1991
+1
+Bistrita Stefan_cel_Mare 10 RO-420013
+Bistrita Unirii 8 RO-420022

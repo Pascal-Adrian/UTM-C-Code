@@ -1,0 +1,59 @@
+
+   (list)->
+
+   +--------------------------------------------------------------------+
+   | ID: 67435892                                                       |
+   | Name: Ioana                                                        |
+   | Surname: Dumitru                                                   |
+   | Date of birth: 19/12/2000                                          |
+   | Gender: f                                                          |
+   | Home adress: Brasov Nicolae_Balcescu 15 RO-500078                  |
+   | Work adress: Brasov Mihai_Viteazu 7 RO-500005                      |
+   +--------------------------------------------------------------------+
+
+
+   +--------------------------------------------------------------------+
+   | ID: 28315670                                                       |
+   | Name: Alexandru                                                    |
+   | Surname: Ionescu                                                   |
+   | Date of birth: 3/7/1989                                            |
+   | Gender: m                                                          |
+   | Home adress: Timisoara Ionel_Fernic 12 RO-300021                   |
+   | Work adress: Timisoara Mihai_Eminescu 7 RO-300058                  |
+   +--------------------------------------------------------------------+
+
+
+   +--------------------------------------------------------------------+
+   | ID: 71218365                                                       |
+   | Name: Maria                                                        |
+   | Surname: Popescu                                                   |
+   | Date of birth: 12/4/1995                                           |
+   | Gender: f                                                          |
+   | Home adress: Cluj-Napoca Horea 5 RO-400202                         |
+   | Work adress: Cluj-Napoca Avram_Iancu 10 RO-400106                  |
+   +--------------------------------------------------------------------+
+
+
+   +--------------------------------------------------------------------+
+   | ID: 89067435                                                       |
+   | Name: Andrei                                                       |
+   | Surname: Negulescu                                                 |
+   | Date of birth: 2/9/1998                                            |
+   | Gender: m                                                          |
+   | Home adress: Iasi Cuza_Voda 23 RO-700023                           |
+   | Work adress: Iasi Canta 17 RO-700055                               |
+   +--------------------------------------------------------------------+
+
+
+   +--------------------------------------------------------------------+
+   | ID: 26685719                                                       |
+   | Name: Lucian                                                       |
+   | Surname: Lupan                                                     |
+   | Date of birth: 23/5/2003                                           |
+   | Gender: m                                                          |
+   | Home adress: Bistrita Stefan_cel_Mare 10 RO-420013                 |
+   | Work adress: Bistrita Unirii 8 RO-420022                           |
+   +--------------------------------------------------------------------+
+
+   <-
+
